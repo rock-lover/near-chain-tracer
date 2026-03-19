@@ -133,7 +133,7 @@ Full Account IDs:
   3fa20dc05139c764...            = 3fa20dc05139c764dc1c236e73622e228fc6d2efab905d5fb39b9355dc267446
 ```
 
-The 3.52 NEAR came from `f1bb2065...` — a DISTRIBUTOR account that moved 177K NEAR across 24 destinations. It was funded by `42c3b82b...` which moved over 2M NEAR total. The trail leads through multiple layers of implicit accounts, with `zavodil.near` appearing as the only named account in the chain.
+The 3.52 NEAR came from `f1bb2065...` — a DISTRIBUTOR account that moved 177K NEAR across 24 destinations. It was funded by `42c3b82b...` which moved over 2M NEAR total. The trail leads through multiple layers of implicit accounts.
 
 ## Data Sources
 
